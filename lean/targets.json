@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-011823-B5E2-ErdosSameLengthSubsetSumsHaveCubeRootLogThreshold",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "af35eea023641e2a606a18e99dcd1c977734d874b189e4d23ceccec949595d08",
+      "source": {
+        "revision": "1c636f0d7d6829d9dc617f14cd10cdbd28ecb6eb",
+        "path": "README.md",
+        "sha256": "da7acfe94c6f17d676d980a45e2354c0e1058102552c72e805f86100df3410f0",
+        "authors": [
+          "Salvatore Mercuri"
+        ],
+        "locator": "Formal Conjectures, first public revision of Erdős Problem 789, question at line 99 and precise proposition at line 102.",
+        "prior_credit": "Paul Erdős formulated the subset-selection problem and credited S. L. G. Choi with the earlier lower bound in his 1973 survey. Samuel Korsky proved a stronger lower bound. Moritz Firsching formalized the stronger bound and the refutation of the cube-root comparison."
+      },
+      "reading": {
+        "en": {
+          "statement": "For each positive integer $n$, let $h(n)$ be the largest integer $m$ such that every $n$-element set $A\\subseteq\\mathbb Z$ contains a subset $B$ with $|B|\\ge m$ and the following property. For any two nonempty subsets $S,T\\subseteq B$,\n$$\n\\sum_{x\\in S}x=\\sum_{x\\in T}x \\quad\\Longrightarrow\\quad |S|=|T|.\n$$\n\nDoes $h(n)=\\Theta((n\\log n)^{1/3})$ as $n\\to\\infty$?",
+          "title": "Cube-root order of size times its logarithm for equal-length subset sums",
+          "value": "The formal statement asks whether the original lower-bound scale also gives a matching upper bound. It fixes the proposition refuted by Korsky’s stronger lower bound."
+        },
+        "zh": {
+          "statement": "对每个正整数 $n$，令 $h(n)$ 为满足下述条件的最大整数 $m$。任意含 $n$ 个元素的整数集合 $A\\subseteq\\mathbb Z$ 都有一个子集 $B$，使得 $|B|\\ge m$，且任意两个非空子集 $S,T\\subseteq B$ 都满足\n$$\n\\sum_{x\\in S}x=\\sum_{x\\in T}x \\quad\\Longrightarrow\\quad |S|=|T|.\n$$\n\n当 $n\\to\\infty$ 时，是否有 $h(n)=\\Theta((n\\log n)^{1/3})$？",
+          "title": "等和必有相同项数的整数子集保证规模是否为规模乘其对数的三次根阶",
+          "value": "核查原有下界的量级能否同时给出匹配的上界，并固定科尔斯基更强的下界所否证的命题。"
+        }
+      }
+    }
+  }
 }
